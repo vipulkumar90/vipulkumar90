@@ -55,6 +55,7 @@
 | 🎧 **CareSoundAI** | 環境音認識とローカルLLMを組み合わせた、高齢者見守り支援Androidアプリ。 |
 | 💼 **Job Alert** | 日本の求人サイトを自動巡回し、新着求人をDiscordへ通知するPythonアプリケーション。 |
 | 🐄 **Ushi Facts** | GitHub Actionsを利用してAIに関する日英バイリンガル豆知識をDiscordへ自動投稿するプロジェクト。 |
+| 💡 **[Bits to Brains](https://vipulkumar90.github.io/bits-to-brains/)** | OSから1つの0と1まで、10段階でズームしていくインタラクティブな解説サイト（CPU、GPU、加算器、トランジスタなど）。英語・日本語対応。 |
 
 ---
 

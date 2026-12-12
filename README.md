@@ -53,6 +53,7 @@ My work focuses on developing **intelligent healthcare systems** using **Machine
 | 🎧 **CareSoundAI** | Privacy-preserving Android application for elderly monitoring using environmental audio recognition and local LLM explanations. |
 | 💼 **Job Alert** | Automated platform that monitors Japanese job websites and sends real-time Discord notifications. |
 | 🐄 **Ushi Facts** | Serverless Python application that automatically posts bilingual AI facts to Discord using GitHub Actions. |
+| 💡 **[Bits to Brains](https://vipulkumar90.github.io/bits-to-brains/)** | Interactive explainer that zooms from an operating system down to a single 0 or 1 in ten levels (CPU, GPU, adder, transistor and more), in English and Japanese. |
 
 ---
 
