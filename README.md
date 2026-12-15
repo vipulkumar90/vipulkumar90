@@ -30,7 +30,7 @@ I'm a Master's student in **AI Life Design** at **Kyushu Institute of Technology
 
 My work focuses on developing **intelligent healthcare systems** using **Machine Learning**, **Human Activity Recognition**, and **Large Language Models**. I enjoy building reproducible research pipelines with the same engineering practices used in production software.
 
-**Current research:** whether a large language model can tune physics-based data augmentation per activity for wearable-sensor HAR. In my controlled study on the REALWORLD dataset, it did not beat the shared PPDA setting (test macro F1 72.7% vs 74.5%). One candidate reason: the validation feedback never showed a frequent error (walking predicted as running) that appears on unseen test subjects. [Code and write-up](https://github.com/vipulkumar90/ppda-llm). Paper for SOFT Kyushu 2026 in preparation.
+**Current research:** whether a large language model can tune physics-based data augmentation per activity for wearable-sensor HAR. In my controlled study on the REALWORLD dataset, it did not beat the shared PPDA setting (test macro F1 72.7% vs 74.5%). One candidate reason: the validation feedback never showed a frequent error (walking predicted as running) that appears on unseen test subjects. [Code and write-up](https://github.com/vipulkumar90/ppda-llm). Paper submitted to SOFT Kyushu 2026 (decision pending).
 
 ---
 
