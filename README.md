@@ -2,7 +2,7 @@
 
 # Hi there, I'm Vipul Kumar 👋
 
-### Software Engineer • Machine Learning Researcher
+### Software Engineer • AI Researcher
 
 <div align="center">
 
