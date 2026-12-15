@@ -10,7 +10,7 @@
 
 </div>
 
-🎓 **九州工業大学大学院** 人間知能システム工学専攻 修士課程
+🎓 **九州工業大学大学院** AIライフデザイン（AI Life Design）修士課程
 
 **機械学習・ヘルスケアAI・ソフトウェア工学**を融合した知的システムの研究・開発に取り組んでいます。
 
@@ -26,11 +26,13 @@
 
 ## 👨‍💻 自己紹介
 
-現在、**九州工業大学大学院** 人間知能システム工学専攻の修士課程に在籍しています。
+現在、**九州工業大学大学院** AIライフデザイン（AI Life Design）の修士課程に在籍しています。
 
 大学院進学前は**3年以上**エンタープライズ向けソフトウェア開発に携わり、現在はその経験を活かしながら、**機械学習**や**ヒューマンアクティビティ認識（HAR）**、**大規模言語モデル（LLM）**を活用したヘルスケアAIの研究に取り組んでいます。
 
 研究だけでなく、実運用を意識した拡張性・保守性の高いソフトウェア開発も大切にしています。
+
+**現在の研究：** 大規模言語モデル（LLM）が、ウェアラブルセンサーによるHARのための物理ベースのデータ拡張を、活動ごとに調整できるかを調べています。REALWORLDデータセットでの統制実験では、LLMは共通のPPDA設定を上回りませんでした（テストmacro F1：72.7% 対 74.5%）。原因の候補として、検証データのフィードバックでは、未知のテスト被験者で頻出する誤り（歩行が走行と予測される）が見えなかったことが挙げられます。[コードと詳細](https://github.com/vipulkumar90/ppda-llm)。SOFT九州 2026向けの論文を準備中です。
 
 ---
 
@@ -49,13 +51,34 @@
 
 ## 🚀 主なプロジェクト
 
+### 🔬 研究
+
 | プロジェクト | 概要 |
 |--------------|------|
-| 🧠 **Human Activity Recognition** | 2次元姿勢推定を用いた行動認識の研究。特徴量設計とLOSO評価による汎化性能の向上を目指しています。 |
+| 🧪 **[LLM-guided PPDA](https://github.com/vipulkumar90/ppda-llm)** | 物理ベースのIMUデータ拡張（PPDA/WIMUSim）の設定を、LLMが活動ごとに選べるかを検証した統制実験。REALWORLD、DeepConvLSTM、3シード、2つの対照条件。結果：共通設定を上回らず、PPDA自体は拡張なしと比べてテストmacro F1を約8.7ポイント改善。[STRCWearlab/PPDA](https://github.com/STRCWearlab/PPDA)のフォーク。 |
+| 🧠 **[Human Activity Recognition](https://github.com/vipulkumar90/pose-based-human-activity-recognition)** | 2次元姿勢推定を用いた行動認識の機械学習パイプライン。特徴量設計とLOSO評価による汎化性能の向上を目指しています。 |
 | 🎧 **CareSoundAI** | 環境音認識とローカルLLMを組み合わせた、高齢者見守り支援Androidアプリ。 |
-| 💼 **Job Alert** | 日本の求人サイトを自動巡回し、新着求人をDiscordへ通知するPythonアプリケーション。 |
-| 🐄 **Ushi Facts** | GitHub Actionsを利用してAIに関する日英バイリンガル豆知識をDiscordへ自動投稿するプロジェクト。 |
-| 💡 **[Bits to Brains](https://vipulkumar90.github.io/bits-to-brains/)** | OSから1つの0と1まで、10段階でズームしていくインタラクティブな解説サイト（CPU、GPU、加算器、トランジスタなど）。英語・日本語対応。 |
+| 📄 **[Paper Knowledge Extractor](https://github.com/vipulkumar90/paper-knowledge-extractor)** | Marker、ローカルLLM、Pydantic、SQLiteを用いて、研究論文を構造化JSONに変換するPythonパイプライン。 |
+
+### 🎮 インタラクティブ作品（公開中）
+
+| プロジェクト | 概要 |
+|--------------|------|
+| 💡 **[Bits to Brains](https://vipulkumar90.github.io/bits-to-brains/)** | コンピューターの仕組みを解説する3Dボクセルのマザーボード。8つのパーツ、8つのミニゲーム、3種類のアートスタイル。英語・日本語対応。 |
+| 🕳️ **[Black Hole Explainer](https://vipulkumar90.github.io/black-hole-explainer/)** | リアルタイムの重力レンズ効果シェーダーを備えた、ブラックホールのインタラクティブ解説。サンドボックスとラボ付き。英語・日本語対応。 |
+| 🌆 **[Pixel Worlds](https://pixel-worlds.career-bloom.workers.dev)** | 計算された2Dライティング、昼夜サイクル、天候を備えた、生きているピクセルアートの世界（WebGL2、PWA対応）。英語・日本語対応。 |
+| 🌾 **[Satoyama Days](https://satoyama-days.career-bloom.workers.dev)** | 日本の山里を舞台にした、のんびり楽しい8ビット風の農業ゲーム。英語・日本語対応。 |
+| 🕵️ **[返事は来週 / Reply Next Week](https://henji-wa-raishu.career-bloom.workers.dev)** | 日本語が学べるミステリー・ビジュアルノベル（JLPT N3目標）。第1巻がプレイ可能。 |
+| 🌱 **[Career Bloom](https://career-bloom.career-bloom.workers.dev)** | ストーリー形式のレッスンとミニゲームで学ぶ、ゲーム感覚の英語学習アプリ。 |
+| 💮 **[Hanamaru Dojo](https://hanamaru-dojo.career-bloom.workers.dev)** | 日本語教師のために作った、生徒ごとのボード、レベル、スタンプ付きのクラス得点管理アプリ。 |
+
+### 🤖 自動化
+
+| プロジェクト | 概要 |
+|--------------|------|
+| 💼 **[Job Alert](https://github.com/vipulkumar90/job-alert)** | 日本の求人サイトを自動巡回し、新着求人をDiscordへ通知するPythonアプリケーション。 |
+| 🐄 **[Ushi Facts](https://github.com/vipulkumar90/ushi-facts)** | GitHub Actionsを利用してAIに関する日英バイリンガル豆知識をDiscordへ自動投稿するPython製Bot。 |
+| 🔤 **[Kotoba Bridge](https://github.com/vipulkumar90/kotoba-bridge)** | 文脈を考慮した日英翻訳を行うDiscord Bot。LLMプロバイダーを切り替え可能。 |
 
 ---
 
@@ -141,6 +164,13 @@
 ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
 
+### フロントエンド・Web
+
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
+![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white)
+
 ### バックエンド・データベース
 
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?logo=dotnet&logoColor=white)
@@ -156,6 +186,8 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-45BA63?logo=playwright&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white)
 
 ---
 
@@ -200,13 +232,13 @@
 ## 💼 職務経歴
 
 ### Senior Software Engineer
-**IDEMIA**
+**IDEMIA**　2025年4月 – 2026年3月
 
 - 生体認証システム向けソフトウェア開発
 - デスクトップ・Webアプリケーション開発
 
 ### Software Consultant
-**NashTech**
+**NashTech**　2023年11月 – 2025年2月
 
 - REST API開発
 - .NET
@@ -215,7 +247,7 @@
 - ユニットテスト
 
 ### Software Developer
-**Nagarro**
+**Nagarro**　2022年7月 – 2023年10月
 
 - エンタープライズWebアプリケーション開発
 - アクセシビリティ対応
@@ -228,7 +260,7 @@
 
 **九州工業大学大学院**
 
-人間知能システム工学専攻
+AIライフデザイン（AI Life Design）
 
 ---
 

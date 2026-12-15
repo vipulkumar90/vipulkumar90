@@ -26,9 +26,11 @@ Building intelligent systems at the intersection of **Machine Learning**, **Heal
 
 ## 👨‍💻 About Me
 
-I'm a Master's student in **Human Intelligence Systems** at **Kyushu Institute of Technology** with **3+ years of professional software engineering experience** building enterprise applications before transitioning into AI research.
+I'm a Master's student in **AI Life Design** at **Kyushu Institute of Technology** with **3+ years of professional software engineering experience** building enterprise applications before transitioning into AI research.
 
 My work focuses on developing **intelligent healthcare systems** using **Machine Learning**, **Human Activity Recognition**, and **Large Language Models**. I enjoy building reproducible research pipelines with the same engineering practices used in production software.
+
+**Current research:** whether a large language model can tune physics-based data augmentation per activity for wearable-sensor HAR. In my controlled study on the REALWORLD dataset, it did not beat the shared PPDA setting (test macro F1 72.7% vs 74.5%). One candidate reason: the validation feedback never showed a frequent error (walking predicted as running) that appears on unseen test subjects. [Code and write-up](https://github.com/vipulkumar90/ppda-llm). Paper for SOFT Kyushu 2026 in preparation.
 
 ---
 
@@ -47,13 +49,34 @@ My work focuses on developing **intelligent healthcare systems** using **Machine
 
 ## 🚀 Featured Projects
 
+### 🔬 Research
+
 | Project | Description |
 |---------|-------------|
-| 🧠 **Human Activity Recognition** | Machine learning pipeline for recognizing human activities from 2D pose estimation using feature engineering and subject-independent evaluation. |
+| 🧪 **[LLM-guided PPDA](https://github.com/vipulkumar90/ppda-llm)** | Controlled study: can an LLM choose activity-specific augmentation settings for physics-based IMU data augmentation (PPDA/WIMUSim)? REALWORLD, DeepConvLSTM, 3 seeds, 2 controls. Result: no gain over the shared setting; PPDA itself adds about 8.7 points of test macro F1 over no augmentation. Fork of [STRCWearlab/PPDA](https://github.com/STRCWearlab/PPDA). |
+| 🧠 **[Human Activity Recognition](https://github.com/vipulkumar90/pose-based-human-activity-recognition)** | Machine learning pipeline for recognizing human activities from 2D pose estimation using feature engineering and subject-independent (LOSO) evaluation. |
 | 🎧 **CareSoundAI** | Privacy-preserving Android application for elderly monitoring using environmental audio recognition and local LLM explanations. |
-| 💼 **Job Alert** | Automated platform that monitors Japanese job websites and sends real-time Discord notifications. |
-| 🐄 **Ushi Facts** | Serverless Python application that automatically posts bilingual AI facts to Discord using GitHub Actions. |
-| 💡 **[Bits to Brains](https://vipulkumar90.github.io/bits-to-brains/)** | Interactive explainer that zooms from an operating system down to a single 0 or 1 in ten levels (CPU, GPU, adder, transistor and more), in English and Japanese. |
+| 📄 **[Paper Knowledge Extractor](https://github.com/vipulkumar90/paper-knowledge-extractor)** | Python pipeline that converts research papers into structured JSON using Marker, local LLMs, Pydantic validation and SQLite. |
+
+### 🎮 Interactive projects (live)
+
+| Project | Description |
+|---------|-------------|
+| 💡 **[Bits to Brains](https://vipulkumar90.github.io/bits-to-brains/)** | A 3D voxel motherboard that explains how computers work: 8 parts, 8 tiny games, 3 art styles. English / 日本語. |
+| 🕳️ **[Black Hole Explainer](https://vipulkumar90.github.io/black-hole-explainer/)** | Interactive explainer with a real-time gravitational lensing shader, a sandbox and a lab. English / 日本語. |
+| 🌆 **[Pixel Worlds](https://pixel-worlds.career-bloom.workers.dev)** | Living full-screen pixel-art worlds with computed 2D light, day-night cycle and weather (WebGL2, installable PWA). English / 日本語. |
+| 🌾 **[Satoyama Days](https://satoyama-days.career-bloom.workers.dev)** | A cozy 8-bit farming game set in a Japanese mountain village. English / 日本語. |
+| 🕵️ **[返事は来週 / Reply Next Week](https://henji-wa-raishu.career-bloom.workers.dev)** | A mystery visual novel that teaches Japanese (JLPT N3 target); Volume 1 is playable. |
+| 🌱 **[Career Bloom](https://career-bloom.career-bloom.workers.dev)** | A game-like English-learning app with story lessons and mini-games. |
+| 💮 **[Hanamaru Dojo](https://hanamaru-dojo.career-bloom.workers.dev)** | Class score tracker with student boards, levels and stamps, built for a Japanese-language teacher. |
+
+### 🤖 Automation
+
+| Project | Description |
+|---------|-------------|
+| 💼 **[Job Alert](https://github.com/vipulkumar90/job-alert)** | Monitors Japanese job websites and sends Discord notifications for newly posted jobs. |
+| 🐄 **[Ushi Facts](https://github.com/vipulkumar90/ushi-facts)** | Serverless Python Discord bot that posts bilingual AI facts using GitHub Actions. |
+| 🔤 **[Kotoba Bridge](https://github.com/vipulkumar90/kotoba-bridge)** | Discord bot for context-aware English ↔ Japanese translation with interchangeable LLM providers. |
 
 ---
 
@@ -149,6 +172,13 @@ both **progress and direction**.
 ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
 
+### Frontend & Web
+
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
+![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white)
+
 ### Backend & Databases
 
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?logo=dotnet&logoColor=white)
@@ -164,6 +194,8 @@ both **progress and direction**.
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-45BA63?logo=playwright&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white)
 
 ---
 
@@ -208,13 +240,13 @@ both **progress and direction**.
 ## 💼 Professional Experience
 
 **Senior Software Engineer**  
-**IDEMIA**
+**IDEMIA** · Apr 2025 – Mar 2026
 
 - Enterprise biometric systems
 - Desktop & web application development
 
 **Software Consultant**  
-**NashTech**
+**NashTech** · Nov 2023 – Feb 2025
 
 - REST APIs
 - .NET
@@ -223,7 +255,7 @@ both **progress and direction**.
 - Unit Testing
 
 **Software Developer**  
-**Nagarro**
+**Nagarro** · Jul 2022 – Oct 2023
 
 - Enterprise web applications
 - Accessibility engineering
@@ -234,7 +266,7 @@ both **progress and direction**.
 
 **Master of Engineering**
 
-Human Intelligence Systems
+AI Life Design
 
 📍 Kyushu Institute of Technology, Japan
 
